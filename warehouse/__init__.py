@@ -1,0 +1,1 @@
+"""Warehouse order processing service."""
