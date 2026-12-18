@@ -1,3 +1,5 @@
+"""Unrefactored v1 baseline, retained for before/after comparison."""
+
 import json
 import os
 import random
